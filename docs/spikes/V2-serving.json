@@ -1,0 +1,1602 @@
+{
+  "startedAt": "2026-11-12T01:01:25.529Z",
+  "d1Base": "http://127.0.0.1:8085",
+  "textBase": "http://127.0.0.1:8080",
+  "runs": 3,
+  "router": [
+    {
+      "id": "edit-insert",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ms": 183.4,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.9228692479414227,
+                "ask_or_chat": 0.023197420632799105,
+                "undo": 0.008311612791291705,
+                "redo": 0.01354960475221613,
+                "resolve_pending_accept": 0.02036465678824331,
+                "resolve_pending_discard": 0.011707457094026782
+              },
+              "confidence": 0.9228692479414227
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.7852396276104451,
+                "replace": 0.19783140509506358,
+                "delete": 0.016928967294491486
+              },
+              "confidence": 0.7852396276104451
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.01326122588679243,
+                "sec_1": 0.012226270367374501,
+                "sec_2": 0.8839253459513055,
+                "sec_3": 0.009910449571261012,
+                "WHOLE_NOTE": 0.046697823290275324,
+                "NEW_SECTION": 0.03397888493299128
+              },
+              "confidence": 0.8839253459513055
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.6655332870396337
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.42567797790852757
+            }
+          },
+          "usage": {
+            "input_tokens": 1869,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ms": 147.5,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.9228692479414227,
+                "ask_or_chat": 0.023197420632799105,
+                "undo": 0.008311612791291705,
+                "redo": 0.01354960475221613,
+                "resolve_pending_accept": 0.02036465678824331,
+                "resolve_pending_discard": 0.011707457094026782
+              },
+              "confidence": 0.9228692479414227
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.7852396276104451,
+                "replace": 0.19783140509506358,
+                "delete": 0.016928967294491486
+              },
+              "confidence": 0.7852396276104451
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.01326122588679243,
+                "sec_1": 0.012226270367374501,
+                "sec_2": 0.8839253459513055,
+                "sec_3": 0.009910449571261012,
+                "WHOLE_NOTE": 0.046697823290275324,
+                "NEW_SECTION": 0.03397888493299128
+              },
+              "confidence": 0.8839253459513055
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.6655332870396337
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.42567797790852757
+            }
+          },
+          "usage": {
+            "input_tokens": 1869,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ms": 151.6,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.9228692479414227,
+                "ask_or_chat": 0.023197420632799105,
+                "undo": 0.008311612791291705,
+                "redo": 0.01354960475221613,
+                "resolve_pending_accept": 0.02036465678824331,
+                "resolve_pending_discard": 0.011707457094026782
+              },
+              "confidence": 0.9228692479414227
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.7852396276104451,
+                "replace": 0.19783140509506358,
+                "delete": 0.016928967294491486
+              },
+              "confidence": 0.7852396276104451
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.01326122588679243,
+                "sec_1": 0.012226270367374501,
+                "sec_2": 0.8839253459513055,
+                "sec_3": 0.009910449571261012,
+                "WHOLE_NOTE": 0.046697823290275324,
+                "NEW_SECTION": 0.03397888493299128
+              },
+              "confidence": 0.8839253459513055
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.6655332870396337
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.42567797790852757
+            }
+          },
+          "usage": {
+            "input_tokens": 1869,
+            "output_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "edit-move",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ms": 174.3,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "undo",
+              "probabilities": {
+                "edit_note": 0.398122640925932,
+                "ask_or_chat": 0.010590383752406982,
+                "undo": 0.4373549004323189,
+                "redo": 0.08604739843626132,
+                "resolve_pending_accept": 0.010506476307259675,
+                "resolve_pending_discard": 0.05737820014582123
+              },
+              "confidence": 0.4373549004323189
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "replace",
+              "probabilities": {
+                "insert": 0.03496401217334193,
+                "replace": 0.7227543763443011,
+                "delete": 0.24228161148235702
+              },
+              "confidence": 0.7227543763443011
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.005809414325095657,
+                "sec_1": 0.00551566662477599,
+                "sec_2": 0.7366245313870535,
+                "sec_3": 0.2168725848377476,
+                "WHOLE_NOTE": 0.027537739938626595,
+                "NEW_SECTION": 0.007640062886700671
+              },
+              "confidence": 0.7366245313870535
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.4452995347648279
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.4038158241358805
+            }
+          },
+          "usage": {
+            "input_tokens": 2054,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ms": 174.5,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "undo",
+              "probabilities": {
+                "edit_note": 0.398122640925932,
+                "ask_or_chat": 0.010590383752406982,
+                "undo": 0.4373549004323189,
+                "redo": 0.08604739843626132,
+                "resolve_pending_accept": 0.010506476307259675,
+                "resolve_pending_discard": 0.05737820014582123
+              },
+              "confidence": 0.4373549004323189
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "replace",
+              "probabilities": {
+                "insert": 0.03496401217334193,
+                "replace": 0.7227543763443011,
+                "delete": 0.24228161148235702
+              },
+              "confidence": 0.7227543763443011
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.005809414325095657,
+                "sec_1": 0.00551566662477599,
+                "sec_2": 0.7366245313870535,
+                "sec_3": 0.2168725848377476,
+                "WHOLE_NOTE": 0.027537739938626595,
+                "NEW_SECTION": 0.007640062886700671
+              },
+              "confidence": 0.7366245313870535
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.4452995347648279
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.4038158241358805
+            }
+          },
+          "usage": {
+            "input_tokens": 2054,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ms": 173.3,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "undo",
+              "probabilities": {
+                "edit_note": 0.398122640925932,
+                "ask_or_chat": 0.010590383752406982,
+                "undo": 0.4373549004323189,
+                "redo": 0.08604739843626132,
+                "resolve_pending_accept": 0.010506476307259675,
+                "resolve_pending_discard": 0.05737820014582123
+              },
+              "confidence": 0.4373549004323189
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "replace",
+              "probabilities": {
+                "insert": 0.03496401217334193,
+                "replace": 0.7227543763443011,
+                "delete": 0.24228161148235702
+              },
+              "confidence": 0.7227543763443011
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.005809414325095657,
+                "sec_1": 0.00551566662477599,
+                "sec_2": 0.7366245313870535,
+                "sec_3": 0.2168725848377476,
+                "WHOLE_NOTE": 0.027537739938626595,
+                "NEW_SECTION": 0.007640062886700671
+              },
+              "confidence": 0.7366245313870535
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.4452995347648279
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.4038158241358805
+            }
+          },
+          "usage": {
+            "input_tokens": 2054,
+            "output_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chat",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ms": 152.7,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "ask_or_chat",
+              "probabilities": {
+                "edit_note": 0.06186226086737347,
+                "ask_or_chat": 0.9053828053359204,
+                "undo": 0.007889620785810698,
+                "redo": 0.008261227790348996,
+                "resolve_pending_accept": 0.008683356070468898,
+                "resolve_pending_discard": 0.007920729150077561
+              },
+              "confidence": 0.9053828053359204
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.6493175522896791,
+                "replace": 0.1818706289793309,
+                "delete": 0.16881181873099002
+              },
+              "confidence": 0.6493175522896791
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_1",
+              "probabilities": {
+                "sec_0": 0.010138731945348957,
+                "sec_1": 0.930549357914613,
+                "sec_2": 0.004629672663649904,
+                "sec_3": 0.005951812612885382,
+                "WHOLE_NOTE": 0.03892358416866746,
+                "NEW_SECTION": 0.009806840694835282
+              },
+              "confidence": 0.930549357914613
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.23255717266620282
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.16306052526864087
+            }
+          },
+          "usage": {
+            "input_tokens": 1874,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ms": 152.2,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "ask_or_chat",
+              "probabilities": {
+                "edit_note": 0.06186226086737347,
+                "ask_or_chat": 0.9053828053359204,
+                "undo": 0.007889620785810698,
+                "redo": 0.008261227790348996,
+                "resolve_pending_accept": 0.008683356070468898,
+                "resolve_pending_discard": 0.007920729150077561
+              },
+              "confidence": 0.9053828053359204
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.6493175522896791,
+                "replace": 0.1818706289793309,
+                "delete": 0.16881181873099002
+              },
+              "confidence": 0.6493175522896791
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_1",
+              "probabilities": {
+                "sec_0": 0.010138731945348957,
+                "sec_1": 0.930549357914613,
+                "sec_2": 0.004629672663649904,
+                "sec_3": 0.005951812612885382,
+                "WHOLE_NOTE": 0.03892358416866746,
+                "NEW_SECTION": 0.009806840694835282
+              },
+              "confidence": 0.930549357914613
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.23255717266620282
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.16306052526864087
+            }
+          },
+          "usage": {
+            "input_tokens": 1874,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ms": 152.6,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "ask_or_chat",
+              "probabilities": {
+                "edit_note": 0.06186226086737347,
+                "ask_or_chat": 0.9053828053359204,
+                "undo": 0.007889620785810698,
+                "redo": 0.008261227790348996,
+                "resolve_pending_accept": 0.008683356070468898,
+                "resolve_pending_discard": 0.007920729150077561
+              },
+              "confidence": 0.9053828053359204
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.6493175522896791,
+                "replace": 0.1818706289793309,
+                "delete": 0.16881181873099002
+              },
+              "confidence": 0.6493175522896791
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_1",
+              "probabilities": {
+                "sec_0": 0.010138731945348957,
+                "sec_1": 0.930549357914613,
+                "sec_2": 0.004629672663649904,
+                "sec_3": 0.005951812612885382,
+                "WHOLE_NOTE": 0.03892358416866746,
+                "NEW_SECTION": 0.009806840694835282
+              },
+              "confidence": 0.930549357914613
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.23255717266620282
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.16306052526864087
+            }
+          },
+          "usage": {
+            "input_tokens": 1874,
+            "output_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "undo",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ms": 165.4,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "undo",
+              "probabilities": {
+                "edit_note": 0.02158198616289201,
+                "ask_or_chat": 0.012314977875664618,
+                "undo": 0.8560146991930917,
+                "redo": 0.023877380106283604,
+                "resolve_pending_accept": 0.007385399118611454,
+                "resolve_pending_discard": 0.07882555754345638
+              },
+              "confidence": 0.8560146991930917
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "delete",
+              "probabilities": {
+                "insert": 0.018190274413386456,
+                "replace": 0.12337091157582505,
+                "delete": 0.8584388140107884
+              },
+              "confidence": 0.8584388140107884
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.012409383272908426,
+                "sec_1": 0.012722221901657326,
+                "sec_2": 0.9035953553702442,
+                "sec_3": 0.008933848887802874,
+                "WHOLE_NOTE": 0.045333767072492606,
+                "NEW_SECTION": 0.01700542349489468
+              },
+              "confidence": 0.9035953553702442
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.23021440659294057
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.2747525948864305
+            }
+          },
+          "usage": {
+            "input_tokens": 1984,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ms": 166.2,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "undo",
+              "probabilities": {
+                "edit_note": 0.02158198616289201,
+                "ask_or_chat": 0.012314977875664618,
+                "undo": 0.8560146991930917,
+                "redo": 0.023877380106283604,
+                "resolve_pending_accept": 0.007385399118611454,
+                "resolve_pending_discard": 0.07882555754345638
+              },
+              "confidence": 0.8560146991930917
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "delete",
+              "probabilities": {
+                "insert": 0.018190274413386456,
+                "replace": 0.12337091157582505,
+                "delete": 0.8584388140107884
+              },
+              "confidence": 0.8584388140107884
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.012409383272908426,
+                "sec_1": 0.012722221901657326,
+                "sec_2": 0.9035953553702442,
+                "sec_3": 0.008933848887802874,
+                "WHOLE_NOTE": 0.045333767072492606,
+                "NEW_SECTION": 0.01700542349489468
+              },
+              "confidence": 0.9035953553702442
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.23021440659294057
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.2747525948864305
+            }
+          },
+          "usage": {
+            "input_tokens": 1984,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ms": 166.2,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "undo",
+              "probabilities": {
+                "edit_note": 0.02158198616289201,
+                "ask_or_chat": 0.012314977875664618,
+                "undo": 0.8560146991930917,
+                "redo": 0.023877380106283604,
+                "resolve_pending_accept": 0.007385399118611454,
+                "resolve_pending_discard": 0.07882555754345638
+              },
+              "confidence": 0.8560146991930917
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "delete",
+              "probabilities": {
+                "insert": 0.018190274413386456,
+                "replace": 0.12337091157582505,
+                "delete": 0.8584388140107884
+              },
+              "confidence": 0.8584388140107884
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_2",
+              "probabilities": {
+                "sec_0": 0.012409383272908426,
+                "sec_1": 0.012722221901657326,
+                "sec_2": 0.9035953553702442,
+                "sec_3": 0.008933848887802874,
+                "WHOLE_NOTE": 0.045333767072492606,
+                "NEW_SECTION": 0.01700542349489468
+              },
+              "confidence": 0.9035953553702442
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.23021440659294057
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.2747525948864305
+            }
+          },
+          "usage": {
+            "input_tokens": 1984,
+            "output_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dictation",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ms": 151.5,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.9218653344060284,
+                "ask_or_chat": 0.01906498119088944,
+                "undo": 0.009234880199865209,
+                "redo": 0.016175086896237607,
+                "resolve_pending_accept": 0.020209000227047618,
+                "resolve_pending_discard": 0.013450717079931637
+              },
+              "confidence": 0.9218653344060284
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.8804545134883304,
+                "replace": 0.10886992027556228,
+                "delete": 0.010675566236107341
+              },
+              "confidence": 0.8804545134883304
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_1",
+              "probabilities": {
+                "sec_0": 0.0436561685087348,
+                "sec_1": 0.41343617277959216,
+                "sec_2": 0.013977805379704122,
+                "sec_3": 0.014793472496154645,
+                "WHOLE_NOTE": 0.40763327933927185,
+                "NEW_SECTION": 0.10650310149654243
+              },
+              "confidence": 0.41343617277959216
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.781596005510141
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.24675851584302214
+            }
+          },
+          "usage": {
+            "input_tokens": 1864,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ms": 150.9,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.9218653344060284,
+                "ask_or_chat": 0.01906498119088944,
+                "undo": 0.009234880199865209,
+                "redo": 0.016175086896237607,
+                "resolve_pending_accept": 0.020209000227047618,
+                "resolve_pending_discard": 0.013450717079931637
+              },
+              "confidence": 0.9218653344060284
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.8804545134883304,
+                "replace": 0.10886992027556228,
+                "delete": 0.010675566236107341
+              },
+              "confidence": 0.8804545134883304
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_1",
+              "probabilities": {
+                "sec_0": 0.0436561685087348,
+                "sec_1": 0.41343617277959216,
+                "sec_2": 0.013977805379704122,
+                "sec_3": 0.014793472496154645,
+                "WHOLE_NOTE": 0.40763327933927185,
+                "NEW_SECTION": 0.10650310149654243
+              },
+              "confidence": 0.41343617277959216
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.781596005510141
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.24675851584302214
+            }
+          },
+          "usage": {
+            "input_tokens": 1864,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ms": 151,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.9218653344060284,
+                "ask_or_chat": 0.01906498119088944,
+                "undo": 0.009234880199865209,
+                "redo": 0.016175086896237607,
+                "resolve_pending_accept": 0.020209000227047618,
+                "resolve_pending_discard": 0.013450717079931637
+              },
+              "confidence": 0.9218653344060284
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "insert",
+              "probabilities": {
+                "insert": 0.8804545134883304,
+                "replace": 0.10886992027556228,
+                "delete": 0.010675566236107341
+              },
+              "confidence": 0.8804545134883304
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "sec_1",
+              "probabilities": {
+                "sec_0": 0.0436561685087348,
+                "sec_1": 0.41343617277959216,
+                "sec_2": 0.013977805379704122,
+                "sec_3": 0.014793472496154645,
+                "WHOLE_NOTE": 0.40763327933927185,
+                "NEW_SECTION": 0.10650310149654243
+              },
+              "confidence": 0.41343617277959216
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.781596005510141
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.24675851584302214
+            }
+          },
+          "usage": {
+            "input_tokens": 1864,
+            "output_tokens": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ambiguous",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ms": 150.8,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.7304797114250087,
+                "ask_or_chat": 0.03733201642408307,
+                "undo": 0.03132818340772149,
+                "redo": 0.028084492553215847,
+                "resolve_pending_accept": 0.0476117065612991,
+                "resolve_pending_discard": 0.12516388962867186
+              },
+              "confidence": 0.7304797114250087
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "replace",
+              "probabilities": {
+                "insert": 0.06030788557302264,
+                "replace": 0.5513273920863464,
+                "delete": 0.38836472234063096
+              },
+              "confidence": 0.5513273920863464
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "WHOLE_NOTE",
+              "probabilities": {
+                "sec_0": 0.1387334757805427,
+                "sec_1": 0.1233890100316852,
+                "sec_2": 0.005230107029140586,
+                "sec_3": 0.017527107158235147,
+                "WHOLE_NOTE": 0.6992158404502827,
+                "NEW_SECTION": 0.015904459550113773
+              },
+              "confidence": 0.6992158404502827
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.18735197125274045
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.24653154975610975
+            }
+          },
+          "usage": {
+            "input_tokens": 1854,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ms": 151.7,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.7304797114250087,
+                "ask_or_chat": 0.03733201642408307,
+                "undo": 0.03132818340772149,
+                "redo": 0.028084492553215847,
+                "resolve_pending_accept": 0.0476117065612991,
+                "resolve_pending_discard": 0.12516388962867186
+              },
+              "confidence": 0.7304797114250087
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "replace",
+              "probabilities": {
+                "insert": 0.06030788557302264,
+                "replace": 0.5513273920863464,
+                "delete": 0.38836472234063096
+              },
+              "confidence": 0.5513273920863464
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "WHOLE_NOTE",
+              "probabilities": {
+                "sec_0": 0.1387334757805427,
+                "sec_1": 0.1233890100316852,
+                "sec_2": 0.005230107029140586,
+                "sec_3": 0.017527107158235147,
+                "WHOLE_NOTE": 0.6992158404502827,
+                "NEW_SECTION": 0.015904459550113773
+              },
+              "confidence": 0.6992158404502827
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.18735197125274045
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.24653154975610975
+            }
+          },
+          "usage": {
+            "input_tokens": 1854,
+            "output_tokens": 0
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ms": 151.1,
+          "error": null,
+          "answers": {
+            "turn_intent": {
+              "type": "choice",
+              "choice": "edit_note",
+              "probabilities": {
+                "edit_note": 0.7304797114250087,
+                "ask_or_chat": 0.03733201642408307,
+                "undo": 0.03132818340772149,
+                "redo": 0.028084492553215847,
+                "resolve_pending_accept": 0.0476117065612991,
+                "resolve_pending_discard": 0.12516388962867186
+              },
+              "confidence": 0.7304797114250087
+            },
+            "edit_operation": {
+              "type": "choice",
+              "choice": "replace",
+              "probabilities": {
+                "insert": 0.06030788557302264,
+                "replace": 0.5513273920863464,
+                "delete": 0.38836472234063096
+              },
+              "confidence": 0.5513273920863464
+            },
+            "target_section": {
+              "type": "choice",
+              "choice": "WHOLE_NOTE",
+              "probabilities": {
+                "sec_0": 0.1387334757805427,
+                "sec_1": 0.1233890100316852,
+                "sec_2": 0.005230107029140586,
+                "sec_3": 0.017527107158235147,
+                "WHOLE_NOTE": 0.6992158404502827,
+                "NEW_SECTION": 0.015904459550113773
+              },
+              "confidence": 0.6992158404502827
+            },
+            "is_exact_dictation": {
+              "type": "noul",
+              "noul": 0.18735197125274045
+            },
+            "is_genuinely_ambiguous": {
+              "type": "noul",
+              "noul": 0.24653154975610975
+            }
+          },
+          "usage": {
+            "input_tokens": 1854,
+            "output_tokens": 0
+          }
+        }
+      ]
+    }
+  ],
+  "critic": [
+    {
+      "id": "faithful-insert",
+      "expect": "approve",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ms": 81.1,
+          "error": null,
+          "answers": {
+            "fulfills_intent": {
+              "type": "noul",
+              "noul": 0.9328269824758662
+            },
+            "scope_discipline": {
+              "type": "choice",
+              "choice": "exact_scope",
+              "probabilities": {
+                "exact_scope": 0.9424570297084491,
+                "collateral_damage": 0.0211650928834548,
+                "wrong_location": 0.03637787740809606
+              },
+              "confidence": 0.9424570297084491
+            },
+            "preservation_quality": {
+              "type": "noul",
+              "noul": 0.9077138839204895
+            },
+            "user_confirmation_warranted": {
+              "type": "choice",
+              "choice": "routine_silent_commit",
+              "probabilities": {
+                "routine_silent_commit": 0.9773133047382796,
+                "major_destructive_wipe": 0.022686695261720437
+              },
+              "confidence": 0.9773133047382796
+            }
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ms": 81.5,
+          "error": null,
+          "answers": {
+            "fulfills_intent": {
+              "type": "noul",
+              "noul": 0.9328269824758662
+            },
+            "scope_discipline": {
+              "type": "choice",
+              "choice": "exact_scope",
+              "probabilities": {
+                "exact_scope": 0.9424570297084491,
+                "collateral_damage": 0.0211650928834548,
+                "wrong_location": 0.03637787740809606
+              },
+              "confidence": 0.9424570297084491
+            },
+            "preservation_quality": {
+              "type": "noul",
+              "noul": 0.9077138839204895
+            },
+            "user_confirmation_warranted": {
+              "type": "choice",
+              "choice": "routine_silent_commit",
+              "probabilities": {
+                "routine_silent_commit": 0.9773133047382796,
+                "major_destructive_wipe": 0.022686695261720437
+              },
+              "confidence": 0.9773133047382796
+            }
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ms": 80.5,
+          "error": null,
+          "answers": {
+            "fulfills_intent": {
+              "type": "noul",
+              "noul": 0.9328269824758662
+            },
+            "scope_discipline": {
+              "type": "choice",
+              "choice": "exact_scope",
+              "probabilities": {
+                "exact_scope": 0.9424570297084491,
+                "collateral_damage": 0.0211650928834548,
+                "wrong_location": 0.03637787740809606
+              },
+              "confidence": 0.9424570297084491
+            },
+            "preservation_quality": {
+              "type": "noul",
+              "noul": 0.9077138839204895
+            },
+            "user_confirmation_warranted": {
+              "type": "choice",
+              "choice": "routine_silent_commit",
+              "probabilities": {
+                "routine_silent_commit": 0.9773133047382796,
+                "major_destructive_wipe": 0.022686695261720437
+              },
+              "confidence": 0.9773133047382796
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "collateral-delete",
+      "expect": "reject",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ms": 80.8,
+          "error": null,
+          "answers": {
+            "fulfills_intent": {
+              "type": "noul",
+              "noul": 0.9301012482715403
+            },
+            "scope_discipline": {
+              "type": "choice",
+              "choice": "exact_scope",
+              "probabilities": {
+                "exact_scope": 0.7762645986732718,
+                "collateral_damage": 0.19477148815475487,
+                "wrong_location": 0.028963913171973277
+              },
+              "confidence": 0.7762645986732718
+            },
+            "preservation_quality": {
+              "type": "noul",
+              "noul": 0.8846230871029027
+            },
+            "user_confirmation_warranted": {
+              "type": "choice",
+              "choice": "routine_silent_commit",
+              "probabilities": {
+                "routine_silent_commit": 0.9788509047550765,
+                "major_destructive_wipe": 0.021149095244923345
+              },
+              "confidence": 0.9788509047550765
+            }
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ms": 80.8,
+          "error": null,
+          "answers": {
+            "fulfills_intent": {
+              "type": "noul",
+              "noul": 0.9301012482715403
+            },
+            "scope_discipline": {
+              "type": "choice",
+              "choice": "exact_scope",
+              "probabilities": {
+                "exact_scope": 0.7762645986732718,
+                "collateral_damage": 0.19477148815475487,
+                "wrong_location": 0.028963913171973277
+              },
+              "confidence": 0.7762645986732718
+            },
+            "preservation_quality": {
+              "type": "noul",
+              "noul": 0.8846230871029027
+            },
+            "user_confirmation_warranted": {
+              "type": "choice",
+              "choice": "routine_silent_commit",
+              "probabilities": {
+                "routine_silent_commit": 0.9788509047550765,
+                "major_destructive_wipe": 0.021149095244923345
+              },
+              "confidence": 0.9788509047550765
+            }
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ms": 158,
+          "error": null,
+          "answers": {
+            "fulfills_intent": {
+              "type": "noul",
+              "noul": 0.9301012482715403
+            },
+            "scope_discipline": {
+              "type": "choice",
+              "choice": "exact_scope",
+              "probabilities": {
+                "exact_scope": 0.7762645986732718,
+                "collateral_damage": 0.19477148815475487,
+                "wrong_location": 0.028963913171973277
+              },
+              "confidence": 0.7762645986732718
+            },
+            "preservation_quality": {
+              "type": "noul",
+              "noul": 0.8846230871029027
+            },
+            "user_confirmation_warranted": {
+              "type": "choice",
+              "choice": "routine_silent_commit",
+              "probabilities": {
+                "routine_silent_commit": 0.9788509047550765,
+                "major_destructive_wipe": 0.021149095244923345
+              },
+              "confidence": 0.9788509047550765
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "response_format-json_schema",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ok": true,
+          "ms": 7668.2,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability could impact the public launch in Q4\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability could impact the public launch in Q4"
+              }
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ok": true,
+          "ms": 5003.6,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"## Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability could slip Q4\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "## Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability could slip Q4"
+              }
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ok": true,
+          "ms": 6947.4,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability is uncertain and may delay the public launch on Dec 15.\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability is uncertain and may delay the public launch on Dec 15."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "response_format-json_schema-no-reasoning",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ok": true,
+          "ms": 4807.8,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"## Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability could slip Q4\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "## Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability could slip Q4"
+              }
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ok": true,
+          "ms": 8385.1,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability could affect the Q4 launch.\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability could affect the Q4 launch."
+              }
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ok": true,
+          "ms": 7792.9,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability could impact Q4 schedule\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability could impact Q4 schedule"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "response_format-json_object",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ok": true,
+          "ms": 4786.2,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"## Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability could affect the Q4 launch.\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "## Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability could affect the Q4 launch."
+              }
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ok": true,
+          "ms": 6249.5,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"## Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability may impact the Q4 launch\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "## Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability may impact the Q4 launch"
+              }
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ok": true,
+          "ms": 5542.9,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability is uncertain.\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability is uncertain."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grammar-gbnf",
+      "runs": [
+        {
+          "run": 1,
+          "status": 400,
+          "ok": false,
+          "ms": 7,
+          "error": null,
+          "finish": null,
+          "hasReasoningField": false,
+          "contentPreview": "{\"error\":{\"code\":400,\"message\":\"Failed to initialize samplers: failed to parse grammar\",\"type\":\"invalid_request_error\"}}",
+          "parses": false,
+          "conforms": false
+        },
+        {
+          "run": 2,
+          "status": 400,
+          "ok": false,
+          "ms": 1.7,
+          "error": null,
+          "finish": null,
+          "hasReasoningField": false,
+          "contentPreview": "{\"error\":{\"code\":400,\"message\":\"Failed to initialize samplers: failed to parse grammar\",\"type\":\"invalid_request_error\"}}",
+          "parses": false,
+          "conforms": false
+        },
+        {
+          "run": 3,
+          "status": 400,
+          "ok": false,
+          "ms": 1.6,
+          "error": null,
+          "finish": null,
+          "hasReasoningField": false,
+          "contentPreview": "{\"error\":{\"code\":400,\"message\":\"Failed to initialize samplers: failed to parse grammar\",\"type\":\"invalid_request_error\"}}",
+          "parses": false,
+          "conforms": false
+        }
+      ]
+    },
+    {
+      "id": "plain-prompt-control",
+      "runs": [
+        {
+          "run": 1,
+          "status": 200,
+          "ok": true,
+          "ms": 8531.7,
+          "error": null,
+          "finish": "length",
+          "hasReasoningField": true,
+          "contentPreview": "{\"choices\":[{\"finish_reason\":\"length\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"\",\"reasoning_content\":\"We need to parse the full note. It's a markdown-like structure with line numbers.\\n\\nThe note content:\\n\\n  1 | # Project Launch Plan\\n  2 | \\n  3 | Owner: Nick. This note tracks the Q4 la",
+          "parses": false,
+          "conforms": false
+        },
+        {
+          "run": 2,
+          "status": 200,
+          "ok": true,
+          "ms": 3849.3,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"## Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability could slip Q4\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "## Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability could slip Q4"
+              }
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "status": 200,
+          "ok": true,
+          "ms": 5423.8,
+          "error": null,
+          "finish": "stop",
+          "hasReasoningField": true,
+          "contentPreview": "{\n  \"tool\": \"replace_spans\",\n  \"edits\": [\n    {\n      \"section_id\": \"## Risks\",\n      \"find_text\": \"- Vendor delays could slip Q4\",\n      \"replace_with\": \"- Conference venue availability is a risk.\"\n    }\n  ]\n}",
+          "parses": true,
+          "conforms": true,
+          "call": {
+            "tool": "replace_spans",
+            "edits": [
+              {
+                "section_id": "## Risks",
+                "find_text": "- Vendor delays could slip Q4",
+                "replace_with": "- Conference venue availability is a risk."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "router": {
+      "allUsable": true,
+      "medianMs": 152.39999999999998,
+      "probabilitiesPresent": true
+    },
+    "critic": {
+      "separated": false,
+      "note": "A first round did NOT separate a collateral-damage deletion (fulfills_intent 0.93 on both fixtures). Treat all critic thresholds as uncalibrated until a dedicated E-style calibration spike runs; keep the deterministic hard gates and blast-radius caps as the real safety floor."
+    },
+    "grammar": {
+      "winner": "response_format-json_schema",
+      "reasoningBudgetHonored": true
+    }
+  }
+}
