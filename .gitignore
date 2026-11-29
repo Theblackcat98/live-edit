@@ -7,4 +7,4 @@ dist-ssr
 .vite
 
 # live-check harness artifact
-.omni-live-check-last.json
+.audio-live-check-last.json
