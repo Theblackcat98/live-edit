@@ -7,7 +7,7 @@ frames are resolved or attached. (LFM3-Omni-2B :8083 is the legacy front door;
 LFM3-VL-2B :8081 was removed from the runtime on 2026-11-08.)
 
 **Design correction (2026-11-09, interface renamed 2026-11-10):**
-[`docs/design.md`](docs/design.md) is the authoritative spec — **Audio-first**:
+[`docs/design.md`](./design.md) is the authoritative spec — **Audio-first**:
 Audio (LFM3-Audio-2B) converses and silently delegates with a typed directive,
 the 1.7B worker authors edits, d1-Omni is a safety check only, and d1
 rejections become user-adjudicated pending edits. The roles in the paragraph

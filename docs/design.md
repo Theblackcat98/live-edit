@@ -3,16 +3,16 @@
 - **Status:** Authoritative design spec, 2026-11-09. Source: the project owner,
   stated in his own words on 2026-11-08/09 after the shipped build was found to
   diverge from the intent.
-- **Supersedes:** the architecture descriptions in `README.md`, `plan.md` §1–§6,
-  and the three `docs/live-edit-*.md` diagrams, wherever they conflict. Those
-  documents described a **supervisor-first** pipeline (d1-Omni + a deterministic
-  layer route and pre-author content; Audio chats only when nothing is edited).
-  That pipeline is what the current code implements — and it is **not** this
-  design. `plan.md` §9–§10 and `docs/repository-audit.md` remain valid as
-  historical records of the shipped build.
-- **Implementation status:** NOT yet implemented. §12 is the delta between this
-  spec and the code on `main`.
-- **Implementation plan:** [`architecture-refactor.md`](./architecture-refactor.md)
+- **Supersedes:** the architecture descriptions in the original README and `plan.md` §1–§6,
+  wherever they conflict. Those documents described a **supervisor-first** pipeline (d1-Omni +
+  a deterministic layer route and pre-author content; Audio chats only when nothing is edited).
+  `plan.md` §9–§10 remain valid as a historical record of the shipped build. The README and the
+  three `live-edit-*.md` diagrams have since been rewritten to match this design.
+- **Implementation status:** the Audio-first turn loop is implemented and is the default `audio`
+  run mode (the supervisor-first pipeline was deleted on 2026-11-09). The §13 acceptance battery is
+  not green yet; see [`verification.md`](./verification.md). §12 below records the delta this spec
+  was written against.
+- **Implementation plan:** `architecture-refactor.md` (not present in this repo)
   — the phased refactor plan (spikes first, then one stage swap per phase)
   that executes §12. Two of its recorded decisions refine this spec: D2 adds a
   `frame_extract` field to the §5 directive schema for `extract` tasks (to be

@@ -1,7 +1,7 @@
 # Project Plan: LFM3 Multimodal Agentic Note & File Workspace ("LiquidScribe")
 
 > **⚠ SUPERSEDED IN PART (2026-11-09).** The authoritative design is now
-> [`docs/design.md`](./docs/design.md) — the owner's corrected, **Omni-first** spec:
+> [`docs/design.md`](./design.md) — the owner's corrected, **Omni-first** spec:
 > Omni converses and silently delegates via a typed directive, the 1.7B worker
 > **authors** edits, d1-Omni is a **safety check only**, and d1 rejections go to the
 > user as pending edits (✓ / ✗). **§1–§6 of this plan describe the earlier
@@ -572,10 +572,10 @@ context policy (worker gets the last 3 edit turns as *outcomes*, not raw
 transcript), hard gates vs. semantic veto, the pending-edit object and UI
 contract, degradation rules, the file-by-file refactor delta (§12 there), and
 acceptance criteria including the README case on a non-empty note — lives in
-[`docs/design.md`](./docs/design.md) and is authoritative. The §10 workstreams
+[`docs/design.md`](./design.md) and is authoritative. The §10 workstreams
 are closed; the next implementation work is the design.md refactor (tracked in
 TODO.md), planned phase-by-phase in
-[`docs/architecture-refactor.md`](./docs/architecture-refactor.md).
+`docs/architecture-refactor.md` (not present in this repo).
 
 
 
